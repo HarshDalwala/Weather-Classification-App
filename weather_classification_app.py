@@ -47,7 +47,7 @@ st.title("Weather Classification App")
 # OR use the full path below.
 # ---------------------------------------------------------
 base_folder = Path(
-    r"C:\Users\admin\Desktop\Tops Technology\Machine Learning\data set\0 Projects\0 Final Projects\Project 2 - Classification Problem - Weather\weather_classification_data.csv"
+    r"weather_classification_data.csv"
 )
 
 # If the full path is not available, check the Python file's folder.
